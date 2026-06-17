@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Читанка — Політика конфіденційності / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0B1124; --surface: #141A33; --raised: #1A2142;
+      --text: #F2EFE6; --secondary: #A9AEC4; --tertiary: #6F7596;
+      --gold: #D9B25A; --link: #9FB4FF; --hairline: rgba(255,255,255,0.08);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+    .brand { font-size: 14px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--secondary); }
+    .brand b { color: var(--gold); }
+    .toggle { display: inline-flex; border: 1px solid var(--hairline); border-radius: 999px; overflow: hidden; }
+    .toggle button {
+      appearance: none; border: 0; background: transparent; color: var(--secondary);
+      font: inherit; font-weight: 600; padding: 6px 14px; cursor: pointer;
+    }
+    .toggle button[aria-pressed="true"] { background: var(--gold); color: #1A1F38; }
+    h1 { font-size: 28px; margin: 18px 0 4px; }
+    h2 { font-size: 19px; margin: 28px 0 8px; color: var(--text); }
+    .updated { color: var(--tertiary); font-size: 14px; margin-bottom: 8px; }
+    p, li { color: var(--secondary); }
+    strong { color: var(--text); }
+    a { color: var(--link); }
+    ul { padding-left: 20px; }
+    li { margin: 4px 0; }
+    .card { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 16px 20px; margin-top: 16px; }
+    .nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 14px; }
+    .nav a { margin-right: 16px; }
+    body[data-lang="uk"] .lang-en { display: none; }
+    body[data-lang="en"] .lang-uk { display: none; }
+  </style>
+</head>
+<body data-lang="uk">
+  <div class="wrap">
+    <header>
+      <div class="brand"><b>✦</b> Читанка</div>
+      <div class="toggle" role="group" aria-label="Language">
+        <button data-set-lang="uk" aria-pressed="true">UA</button>
+        <button data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <!-- ====================== УКРАЇНСЬКА ====================== -->
+    <section class="lang-uk">
+      <h1>Політика конфіденційності</h1>
+      <div class="updated">Редакція від 13 червня 2026</div>
+      <p>Ця Політика пояснює, які дані збирає застосунок «Читанка» (далі — «застосунок»), навіщо і як ми їх обробляємо.</p>
+
+      <h2>Які дані ми збираємо</h2>
+      <ul>
+        <li><strong>Email</strong> — коли ти створюєш акаунт (для входу й синхронізації між пристроями). У режимі <strong>гостя</strong> email не збирається — сесія анонімна.</li>
+        <li><strong>Дані читання</strong> — книги, які ти додаєш, їхній статус (хочу прочитати / читаю / прочитано), оцінки, нотатки, дати прочитань та колекції.</li>
+        <li><strong>Технічні дані сесії</strong> — токен автентифікації, що зберігається локально на твоєму пристрої, щоб тримати тебе в акаунті.</li>
+      </ul>
+
+      <h2>Доступ до камери</h2>
+      <ul>
+        <li><strong>Камера</strong> — використовується лише для сканування штрихкоду (ISBN) книги. Зображення з камери не зберігається й нікуди не надсилається.</li>
+      </ul>
+
+      <h2>Навіщо ми це обробляємо</h2>
+      <p>Дані потрібні винятково для роботи застосунку: зберігати твою бібліотеку, статуси й історію прочитань, синхронізувати їх між пристроями. Правова підстава (GDPR) — виконання угоди про надання сервісу та твоя згода.</p>
+
+      <h2>Аналітика та трекери</h2>
+      <p>Застосунок <strong>не використовує</strong> жодної аналітики, рекламних мереж чи трекерів. Ми не відстежуємо твою поведінку, не збираємо краш-статистику й не передаємо дані для реклами між застосунками.</p>
+
+      <h2>Треті сторони</h2>
+      <ul>
+        <li><strong>Supabase</strong> — зберігання даних і автентифікація (обробник за нашим дорученням).</li>
+        <li><strong>Google Books</strong> та <strong>Open Library</strong> — пошук книг. Туди надсилається лише пошуковий запит або ISBN; персональні дані ми їм не передаємо.</li>
+      </ul>
+
+      <h2>Зберігання й захист</h2>
+      <p>Дані зберігаються в Supabase із розмежуванням доступу (Row Level Security) — кожен користувач бачить лише свої записи. Дані зберігаються, доки існує акаунт.</p>
+
+      <h2>Твої права</h2>
+      <p>Ти можеш переглянути, виправити або видалити свої дані. Видалити акаунт разом з усіма даними можна прямо в застосунку: <strong>Профіль → «Видалити акаунт»</strong> (а в режимі гостя — «Видалити дані гостя»). Також можеш скористатися будь-яким із прав GDPR: доступ, виправлення, видалення, перенесення, відкликання згоди.</p>
+
+      <h2>Діти</h2>
+      <p>Застосунок не призначений для дітей молодше 13 років, і ми свідомо не збираємо їхні дані.</p>
+
+      <h2>Зміни до Політики</h2>
+      <p>Ми можемо оновлювати цю Політику. Актуальна редакція завжди доступна тут і в застосунку, з датою редакції вгорі.</p>
+
+      <h2>Контакт</h2>
+      <p>Питання щодо приватності — на <a href="mailto:tkuzmiy@gmail.com">tkuzmiy@gmail.com</a>.</p>
+    </section>
+
+    <!-- ====================== ENGLISH ====================== -->
+    <section class="lang-en">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated June 13, 2026</div>
+      <p>This Policy explains what data the “Chytanka” app (the “app”) collects, why, and how we process it.</p>
+
+      <h2>What data we collect</h2>
+      <ul>
+        <li><strong>Email</strong> — when you create an account (for sign-in and syncing across devices). In <strong>guest</strong> mode no email is collected — the session is anonymous.</li>
+        <li><strong>Reading data</strong> — the books you add, their status (want to read / reading / read), ratings, notes, reading dates, and collections.</li>
+        <li><strong>Session data</strong> — an authentication token stored locally on your device to keep you signed in.</li>
+      </ul>
+
+      <h2>Camera access</h2>
+      <ul>
+        <li><strong>Camera</strong> — used only to scan a book’s barcode (ISBN). The camera image is not stored or sent anywhere.</li>
+      </ul>
+
+      <h2>Why we process it</h2>
+      <p>Data is used solely to run the app: to store your library, statuses and reading history, and sync them across devices. The legal basis (GDPR) is performance of our service agreement with you and your consent.</p>
+
+      <h2>Analytics and trackers</h2>
+      <p>The app uses <strong>no</strong> analytics, ad networks, or trackers. We do not track your behavior, collect crash analytics, or share data for cross-app advertising.</p>
+
+      <h2>Third parties</h2>
+      <ul>
+        <li><strong>Supabase</strong> — data storage and authentication (a processor acting on our behalf).</li>
+        <li><strong>Google Books</strong> and <strong>Open Library</strong> — book search. Only your search query or an ISBN is sent; we do not send them personal data.</li>
+      </ul>
+
+      <h2>Storage and security</h2>
+      <p>Data is stored in Supabase with Row Level Security — each user can see only their own records. Data is kept for as long as the account exists.</p>
+
+      <h2>Your rights</h2>
+      <p>You can view, correct, or delete your data. You can delete your account along with all data right in the app: <strong>Profile → “Delete account”</strong> (in guest mode — “Delete guest data”). You may also exercise any GDPR right: access, rectification, erasure, portability, withdrawal of consent.</p>
+
+      <h2>Children</h2>
+      <p>The app is not intended for children under 13, and we do not knowingly collect their data.</p>
+
+      <h2>Changes to this Policy</h2>
+      <p>We may update this Policy. The current version is always available here and in the app, with the revision date at the top.</p>
+
+      <h2>Contact</h2>
+      <p>Privacy questions — <a href="mailto:tkuzmiy@gmail.com">tkuzmiy@gmail.com</a>.</p>
+    </section>
+
+    <div class="nav">
+      <a href="./index.html"><span class="lang-uk">На головну</span><span class="lang-en">Home</span></a>
+      <a href="./support.html"><span class="lang-uk">Підтримка</span><span class="lang-en">Support</span></a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      function pick() {
+        var saved = localStorage.getItem('chytanka-lang');
+        if (saved === 'uk' || saved === 'en') return saved;
+        var l = (navigator.language || '').toLowerCase();
+        return l.indexOf('en') === 0 ? 'en' : 'uk';
+      }
+      function set(l) {
+        document.body.setAttribute('data-lang', l);
+        document.documentElement.setAttribute('lang', l);
+        localStorage.setItem('chytanka-lang', l);
+        var btns = document.querySelectorAll('[data-set-lang]');
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-set-lang') === l ? 'true' : 'false');
+        }
+      }
+      var btns = document.querySelectorAll('[data-set-lang]');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].addEventListener('click', function () { set(this.getAttribute('data-set-lang')); });
+      }
+      set(pick());
+    })();
+  </script>
+</body>
+</html>

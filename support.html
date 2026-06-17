@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Читанка — Підтримка / Support</title>
+  <style>
+    :root {
+      --bg: #0B1124; --surface: #141A33; --raised: #1A2142;
+      --text: #F2EFE6; --secondary: #A9AEC4; --tertiary: #6F7596;
+      --gold: #D9B25A; --link: #9FB4FF; --hairline: rgba(255,255,255,0.08);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+    .brand { font-size: 14px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--secondary); }
+    .brand b { color: var(--gold); }
+    .toggle { display: inline-flex; border: 1px solid var(--hairline); border-radius: 999px; overflow: hidden; }
+    .toggle button {
+      appearance: none; border: 0; background: transparent; color: var(--secondary);
+      font: inherit; font-weight: 600; padding: 6px 14px; cursor: pointer;
+    }
+    .toggle button[aria-pressed="true"] { background: var(--gold); color: #1A1F38; }
+    h1 { font-size: 28px; margin: 18px 0 4px; }
+    h2 { font-size: 19px; margin: 28px 0 8px; }
+    p { color: var(--secondary); }
+    strong { color: var(--text); }
+    a { color: var(--link); }
+    .contact { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 16px 20px; margin: 16px 0 8px; }
+    .contact a { font-weight: 600; }
+    .faq { margin-top: 8px; }
+    .faq .q { color: var(--text); font-weight: 600; margin: 18px 0 2px; }
+    .faq .a { color: var(--secondary); margin: 0; }
+    .nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 14px; }
+    .nav a { margin-right: 16px; }
+    body[data-lang="uk"] .lang-en { display: none; }
+    body[data-lang="en"] .lang-uk { display: none; }
+  </style>
+</head>
+<body data-lang="uk">
+  <div class="wrap">
+    <header>
+      <div class="brand"><b>✦</b> Читанка</div>
+      <div class="toggle" role="group" aria-label="Language">
+        <button data-set-lang="uk" aria-pressed="true">UA</button>
+        <button data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <!-- ====================== УКРАЇНСЬКА ====================== -->
+    <section class="lang-uk">
+      <h1>Підтримка</h1>
+      <p>Маєш питання або щось не працює? Напиши нам — допоможемо.</p>
+      <div class="contact">Email: <a href="mailto:tkuzmiy@gmail.com">tkuzmiy@gmail.com</a></div>
+
+      <h2>Часті питання</h2>
+      <div class="faq">
+        <p class="q">Як додати книгу?</p>
+        <p class="a">Бібліотека → кнопка «＋» → пошук за назвою чи автором. Якщо книги немає в каталозі — «Ввести вручну».</p>
+
+        <p class="q">Чому в деяких книг немає обкладинки чи рейтингу?</p>
+        <p class="a">Обкладинки й рейтинги беруться з відкритих джерел (Google Books, Open Library). Для частини книг, особливо україномовних, там цих даних немає.</p>
+
+        <p class="q">Як видалити книгу?</p>
+        <p class="a">Відкрий книгу → внизу «Видалити книгу». Книга й уся її історія прочитань будуть видалені.</p>
+
+        <p class="q">Як працює історія прочитань?</p>
+        <p class="a">Кожне прочитання — окремий запис із датами та оцінкою. Перечитування створює новий запис, попередні зберігаються.</p>
+
+        <p class="q">Як видалити акаунт?</p>
+        <p class="a">Профіль → «Видалити акаунт». Це видаляє акаунт і всі пов’язані дані. У режимі гостя — «Видалити дані гостя».</p>
+      </div>
+    </section>
+
+    <!-- ====================== ENGLISH ====================== -->
+    <section class="lang-en">
+      <h1>Support</h1>
+      <p>Have a question or something not working? Write to us — we’ll help.</p>
+      <div class="contact">Email: <a href="mailto:tkuzmiy@gmail.com">tkuzmiy@gmail.com</a></div>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <p class="q">How do I add a book?</p>
+        <p class="a">Library → the “＋” button → search by title or author. If the book isn’t in the catalog — “Enter manually”.</p>
+
+        <p class="q">Why do some books have no cover or rating?</p>
+        <p class="a">Covers and ratings come from open sources (Google Books, Open Library). For some books, especially Ukrainian ones, that data isn’t available there.</p>
+
+        <p class="q">How do I delete a book?</p>
+        <p class="a">Open the book → “Delete book” at the bottom. The book and its entire reading history will be removed.</p>
+
+        <p class="q">How does reading history work?</p>
+        <p class="a">Each read is a separate entry with dates and a rating. A re-read creates a new entry; previous ones are kept.</p>
+
+        <p class="q">How do I delete my account?</p>
+        <p class="a">Profile → “Delete account”. This removes the account and all related data. In guest mode — “Delete guest data”.</p>
+      </div>
+    </section>
+
+    <div class="nav">
+      <a href="./index.html"><span class="lang-uk">На головну</span><span class="lang-en">Home</span></a>
+      <a href="./privacy.html"><span class="lang-uk">Конфіденційність</span><span class="lang-en">Privacy</span></a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      function pick() {
+        var saved = localStorage.getItem('chytanka-lang');
+        if (saved === 'uk' || saved === 'en') return saved;
+        var l = (navigator.language || '').toLowerCase();
+        return l.indexOf('en') === 0 ? 'en' : 'uk';
+      }
+      function set(l) {
+        document.body.setAttribute('data-lang', l);
+        document.documentElement.setAttribute('lang', l);
+        localStorage.setItem('chytanka-lang', l);
+        var btns = document.querySelectorAll('[data-set-lang]');
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-set-lang') === l ? 'true' : 'false');
+        }
+      }
+      var btns = document.querySelectorAll('[data-set-lang]');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].addEventListener('click', function () { set(this.getAttribute('data-set-lang')); });
+      }
+      set(pick());
+    })();
+  </script>
+</body>
+</html>
